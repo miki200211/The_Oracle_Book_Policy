@@ -37,7 +37,7 @@
                         <li><a href="#introduction" class="toc-link active"><i class="fa-solid fa-book-open"></i> Introduction</a></li>
                         <li><a href="#information-collection" class="toc-link"><i class="fa-solid fa-database"></i> 1. Information Collection</a></li>
                         <li><a href="#admob-advertising" class="toc-link"><i class="fa-solid fa-rectangle-ad"></i> 2. AdMob Advertising</a></li>
-                        <li><a href="#simulated-payments" class="toc-link"><i class="fa-solid fa-credit-card"></i> 3. Simulated Payments</a></li>
+                        <li><a href="#in-app-purchases" class="toc-link"><i class="fa-solid fa-credit-card"></i> 3. In-App Purchases</a></li>
                         <li><a href="#app-permissions" class="toc-link"><i class="fa-solid fa-key"></i> 4. Device Permissions</a></li>
                         <li><a href="#global-compliance" class="toc-link"><i class="fa-solid fa-scale-balanced"></i> 5. Privacy Compliance</a></li>
                         <li><a href="#children-privacy" class="toc-link"><i class="fa-solid fa-child-reaching"></i> 6. Children's Privacy</a></li>
@@ -111,14 +111,14 @@
                 <p>To learn more about AdMob's practices, please read the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Partner Technology Policy</a>.</p>
             </section>
 
-            <section id="simulated-payments" class="policy-section">
-                <h2><i class="fa-solid fa-credit-card"></i> 3. Simulated Payments & Off-line Upgrade</h2>
-                <p>The Oracle Book offers a "Stellar Premium" purchase to remove banner and interstitial advertisements from features like the <em>Star Orbit Dial</em>.</p>
-                <p>Currently, the payment system in the application is a **simulated client-side transaction**. Clicking the "Remove Ads" option prompts a local simulation confirmation dialogue to unlock the premium state. Because this transaction is processed locally for simulation:</p>
+            <section id="in-app-purchases" class="policy-section">
+                <h2><i class="fa-solid fa-credit-card"></i> 3. In-App Purchases & Payments</h2>
+                <p>The Oracle Book offers a "Stellar Premium" upgrade, which can be purchased to permanently remove banner and interstitial advertisements from the application (such as in the <em>Star Orbit Dial</em>).</p>
+                <p>All in-app purchases are securely processed and billed by the official app store (such as <strong>Google Play Billing</strong>) under their respective security policies. To protect your financial security:</p>
                 <ul>
-                    <li>No actual billing, credit card numbers, bank details, or transactional information are processed.</li>
-                    <li>No financial records are transmitted or stored remotely.</li>
-                    <li>Your "Stellar Premium" state is saved strictly on your local device storage.</li>
+                    <li>We do not directly collect, handle, process, or store your payment details, credit card numbers, billing addresses, or transactional data.</li>
+                    <li>Payment processing is encrypted and completed by Google Play's built-in secure payment system.</li>
+                    <li>We only receive a cryptographic receipt or transaction status token from Google Play to activate your offline "Stellar Premium" ad-free status.</li>
                 </ul>
             </section>
 
@@ -137,6 +137,12 @@
                             <span class="perm-badge"><i class="fa-solid fa-wave-square"></i> VIBRATE</span>
                         </div>
                         <p>Used to provide haptic feedback when you shake your device to trigger oracle readings, creating a tactile and immersive feeling.</p>
+                    </div>
+                    <div class="permission-item">
+                        <div class="permission-header">
+                            <span class="perm-badge"><i class="fa-solid fa-volume-high"></i> AUDIO PLAYBACK</span>
+                        </div>
+                        <p>Uses the device's audio output to play background music and divine sound effects to enhance the interactive oracle experience. All audio processes run locally on your device.</p>
                     </div>
                 </div>
             </section>
